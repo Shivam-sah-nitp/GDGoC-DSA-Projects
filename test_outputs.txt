@@ -1,0 +1,33 @@
+Compiler: g++ -std=c++17 -Wall -Wextra
+
+=== Problem 1: BookWaitlistManagementStructure.cpp ===
+Build Status: Compiled successfully (0 warnings, exit code 0)
+Output:
+S1
+S3
+EMPTY
+S20
+
+Verification:
+- Test Case 1: Expected [S1, S3]   | Actual [S1, S3]   | PASS
+- Test Case 2: Expected [EMPTY, S20] | Actual [EMPTY, S20] | PASS
+
+=== Problem 2: MinimumExamHallsAllocation.cpp ===
+Build Status: Compiled successfully (0 warnings, exit code 0)
+Output:
+3
+1
+
+Verification:
+- Test Case 1 (Overlapping): Expected 3 | Actual 3 | PASS
+- Test Case 2 (Back-to-Back): Expected 1 | Actual 1 | PASS
+
+=== Problem 3: CoursePrerequisiteDeadlockVerification.cpp ===
+Build Status: Compiled successfully (0 warnings, exit code 0)
+Output:
+1
+0
+
+Verification:
+- Test Case 1 (Valid Schedule): Expected True (1)    | Actual 1 | PASS
+- Test Case 2 (Circular Deadlock): Expected False (0) | Actual 0 | PASS
